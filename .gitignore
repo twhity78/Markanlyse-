@@ -12,3 +12,6 @@ output/*.pdf
 output/*.db
 output/photos/
 output/receipts/
+
+# Persönliche Abrechnungen nur im privaten Repo nk-abrechnung
+Abrechnungen/
